@@ -1,0 +1,16 @@
+{
+  "name": "student-helper",
+  "version": "1.0.0",
+  "description": "مساعد الطالب الشامل لاستخراج النصوص والـ OCR البصري والتلخيص والترجمة وبناء الاختبارات التفاعلية باستخدام JavaScript",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "pdf-to-images": "node scripts/pdf_pages_to_images.mjs",
+    "extract-pptx": "node scripts/extract_pptx_content.mjs",
+    "extract-docx": "node scripts/extract_docx_content.mjs"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "mupdf": "^1.3.0"
+  }
+}
